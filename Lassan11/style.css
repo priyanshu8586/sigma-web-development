@@ -3,7 +3,9 @@
   padding: 0;
 }
 
-html
+html{
+  
+}
 .box{
   border: 2px solid blueviolet;
   background-color: aquamarine;
