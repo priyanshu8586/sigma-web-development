@@ -15,7 +15,7 @@
 .conter{
   border: 2px solid blueviolet;
   background-color: aquamarine;
-  margin:  auto;
+  margin: 2px auto;
   /*width: 233px;*/
   width: 80vw;
   box-sizing: border-box;
