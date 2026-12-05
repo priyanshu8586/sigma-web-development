@@ -37,7 +37,7 @@ while read -r directory event filename; do
 
         git add -A
 
-        if git commit -m ""; then
+        if git commit -m "sigma-web-development"; then
 
             echo "Uploading to GitHub..."
 
