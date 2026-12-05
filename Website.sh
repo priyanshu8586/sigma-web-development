@@ -37,7 +37,7 @@ while read -r directory event filename; do
 
         git add -A
 
-        if git commit -m "Auto update: $(date '+%Y-%m-%d %H:%M:%S')"; then
+        if git commit -m ""; then
 
             echo "Uploading to GitHub..."
 
