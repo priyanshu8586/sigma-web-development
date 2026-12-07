@@ -5,7 +5,7 @@
 
 .box{
   border: 2px solid blueviolet;
-  //
+  display: inline-block;
   width: 23px;
   margin: 33px;
   padding: 93px;
