@@ -3,7 +3,7 @@
 
 # HTML CSS JS Auto GitHub Upload System
 
-PROJECT="$HOME/sigma-web-development"
+PROJECT="$HOME/project/sigma-web-development"
 
 # Check project directory
 if [ ! -d "$PROJECT/.git" ]; then
